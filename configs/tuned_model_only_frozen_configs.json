@@ -1,0 +1,682 @@
+﻿{
+  "Ailerons.csv": {
+    "ReHCo": {
+      "batch_size": 512,
+      "hidden_dim": 128,
+      "max_depth": 6,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 512,
+      "dropout": 0.1,
+      "hidden_dim": 128,
+      "lr": 0.0003
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 512,
+      "lr": 0.001,
+      "n_bins": null,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 1.0,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 1.0,
+      "lr": 0.0003,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 256,
+      "d_token": 96,
+      "lr": 0.0001,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 512,
+      "depth": 4,
+      "lr": 0.001,
+      "num_trees": 64
+    }
+  },
+  "Ames_Housing.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 4,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.1,
+      "hidden_dim": 128,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 256,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 512,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": null,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 0.5,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 1.0,
+      "lr": 0.0003,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 192,
+      "lr": 0.0003,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 4,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "Bank8FM.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 4,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "pseudo_weight": 0.5
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.2,
+      "hidden_dim": 128,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": null,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 1.0,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 1.0,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 96,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "California_Housing.csv": {
+    "ReHCo": {
+      "batch_size": 512,
+      "hidden_dim": 256,
+      "max_depth": 4,
+      "n_estimators": 100
+    },
+    "XGBoost": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "subsample": 1.0
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "pseudo_weight": 0.5
+    },
+    "NN Self-Training": {
+      "batch_size": 512,
+      "dropout": 0.1,
+      "hidden_dim": 128,
+      "lr": 0.0003
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": 10,
+      "unlabeled_batch_ratio": 0.25
+    },
+    "UCVME": {
+      "consistency_weight": 1.0,
+      "ema_decay": 0.995,
+      "lr": 0.001,
+      "rampup_epochs": 20
+    },
+    "RankUp": {
+      "conf_threshold": 0.7,
+      "consistency_weight": 1.0,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 96,
+      "lr": 0.0003,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 64
+    }
+  },
+  "Cpu_act.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 4,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 100,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "pseudo_weight": 0.5
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.1,
+      "hidden_dim": 128,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "samples_per_iter": 500
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 10,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": 10,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 0.5,
+      "ema_decay": 0.99,
+      "lr": 0.0003,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 1.0,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 96,
+      "lr": 0.0003,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 4,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "Diamonds.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 6,
+      "n_estimators": 100
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 100,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.2,
+      "hidden_dim": 256,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 256,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": 10,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 0.5,
+      "ema_decay": 0.995,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 0.5,
+      "lr": 0.001,
+      "ranking_weight": 0.5
+    },
+    "FT-Transformer": {
+      "batch_size": 256,
+      "d_token": 192,
+      "lr": 0.0001,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 512,
+      "depth": 4,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "Elevators.csv": {
+    "ReHCo": {
+      "batch_size": 512,
+      "hidden_dim": 256,
+      "max_depth": 6,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "n_estimators": 300,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.2,
+      "hidden_dim": 128,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 256,
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 10,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": 10,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 0.5,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 20
+    },
+    "RankUp": {
+      "conf_threshold": 0.7,
+      "consistency_weight": 0.5,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 192,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 64
+    }
+  },
+  "House_Sales.csv": {
+    "ReHCo": {
+      "batch_size": 512,
+      "hidden_dim": 256,
+      "max_depth": 6,
+      "n_estimators": 100
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "pseudo_weight": 0.5
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.2,
+      "hidden_dim": 256,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 256,
+      "learning_rate": 0.1,
+      "max_depth": 4,
+      "samples_per_iter": 250
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 10,
+      "lr": 0.001,
+      "mask_p": 0.2
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": null,
+      "unlabeled_batch_ratio": 0.5
+    },
+    "UCVME": {
+      "consistency_weight": 1.0,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.9,
+      "consistency_weight": 0.5,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 256,
+      "d_token": 192,
+      "lr": 0.0001,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "Pol.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 6,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.1,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.1,
+      "hidden_dim": 256,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "samples_per_iter": 500
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 10,
+      "lr": 0.001,
+      "mask_p": 0.3
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": null,
+      "unlabeled_batch_ratio": 0.25
+    },
+    "UCVME": {
+      "consistency_weight": 1.0,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.7,
+      "consistency_weight": 0.5,
+      "lr": 0.001,
+      "ranking_weight": 0.5
+    },
+    "FT-Transformer": {
+      "batch_size": 256,
+      "d_token": 192,
+      "lr": 0.0003,
+      "weight_decay": 0.0001
+    },
+    "NODE": {
+      "batch_size": 512,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  },
+  "SGEMM_GPU.csv": {
+    "ReHCo": {
+      "batch_size": 256,
+      "hidden_dim": 128,
+      "max_depth": 6,
+      "n_estimators": 300
+    },
+    "XGBoost": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 100,
+      "subsample": 0.8
+    },
+    "XGB Self-Training": {
+      "learning_rate": 0.05,
+      "max_depth": 6,
+      "n_estimators": 300,
+      "pseudo_weight": 0.3
+    },
+    "NN Self-Training": {
+      "batch_size": 256,
+      "dropout": 0.2,
+      "hidden_dim": 128,
+      "lr": 0.001
+    },
+    "Co-Training": {
+      "hidden_dim": 128,
+      "learning_rate": 0.05,
+      "max_depth": 4,
+      "samples_per_iter": 500
+    },
+    "VIME": {
+      "batch_size": 256,
+      "epochs_pretext": 20,
+      "lr": 0.001,
+      "mask_p": 0.3
+    },
+    "DRILL": {
+      "batch_size": 256,
+      "lr": 0.001,
+      "n_bins": 10,
+      "unlabeled_batch_ratio": 0.25
+    },
+    "UCVME": {
+      "consistency_weight": 0.5,
+      "ema_decay": 0.99,
+      "lr": 0.001,
+      "rampup_epochs": 50
+    },
+    "RankUp": {
+      "conf_threshold": 0.7,
+      "consistency_weight": 0.5,
+      "lr": 0.001,
+      "ranking_weight": 1.0
+    },
+    "FT-Transformer": {
+      "batch_size": 512,
+      "d_token": 192,
+      "lr": 0.0001,
+      "weight_decay": 1e-05
+    },
+    "NODE": {
+      "batch_size": 256,
+      "depth": 6,
+      "lr": 0.001,
+      "num_trees": 128
+    }
+  }
+}

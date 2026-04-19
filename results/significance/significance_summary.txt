@@ -1,0 +1,34 @@
+﻿Main Benchmark Statistical Significance Analysis
+============================================================
+Input CSV: logs\remote_rewrite\paper_full_20260408_212050_012f98f\full_benchmark_results_20260408_214503_paper_full_20260408_212050_012f98f.csv
+Metric: RMSE_mean (lower is better)
+
+Average Ranks
+------------------------------------------------------------
+ReHCo                1.8000
+FT-Transformer       2.2000
+NN Self-Training     4.8000
+XGBoost              5.3000
+DRILL                5.5000
+XGB Self-Training    6.2000
+RankUp               6.5000
+Co-Training          7.8000
+UCVME                8.1000
+NODE                 8.4000
+VIME                 9.4000
+
+Friedman Test
+------------------------------------------------------------
+Statistic: 54.109091
+p-value : 0.0000000463
+
+Nemenyi / CD
+------------------------------------------------------------
+Critical value q_alpha: 3.218654
+Rank standard error  : 1.483240
+Critical difference  : 4.774035
+
+Wilcoxon Signed-Rank (ReHCo vs selected baselines)
+------------------------------------------------------------
+ReHCo vs FT-Transformer: W=25.0000, p=0.8457031250, wins/losses/ties=5/5/0, geo_ratio=1.001027
+ReHCo vs XGBoost: W=0.0000, p=0.0019531250, wins/losses/ties=10/0/0, geo_ratio=0.872164

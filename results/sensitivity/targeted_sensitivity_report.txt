@@ -1,0 +1,39 @@
+﻿Merged Targeted ReHCo Sensitivity Study
+================================================================================
+Input raw CSV files:
+- targeted_sensitivity_raw_20260418_201015_targeted_sensitivity_full5_parallel_20260418_Ames_Housing.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Bank8FM_alpha_min.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Bank8FM_inc_trees.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Bank8FM_unlabeled_weight_ratio.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Pol_alpha_min.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Pol_inc_trees.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_Pol_unlabeled_weight_ratio.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_SGEMM_GPU_alpha_min.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_SGEMM_GPU_inc_trees.csv
+- targeted_sensitivity_raw_20260418_202254_targeted_sensitivity_full5_parallel_20260418_SGEMM_GPU_unlabeled_weight_ratio.csv
+
+Raw CSV: targeted_sensitivity_raw_20260418_205050_targeted_sensitivity_full5_merged_20260418.csv
+Summary CSV: targeted_sensitivity_summary_20260418_205050_targeted_sensitivity_full5_merged_20260418.csv
+Contrast CSV: targeted_sensitivity_contrast_20260418_205050_targeted_sensitivity_full5_merged_20260418.csv
+
+[alpha_min]
+  value=0.0: geo_ratio_vs_default=1.0006, avg_rank=3.25, wins/losses/ties=1/2/1
+  value=0.05: geo_ratio_vs_default=1.0003, avg_rank=2.75, wins/losses/ties=2/1/1
+  value=0.1: geo_ratio_vs_default=1.0000, avg_rank=3.50, wins/losses/ties=0/0/4
+  value=0.15: geo_ratio_vs_default=0.9998, avg_rank=3.50, wins/losses/ties=2/1/1
+  value=0.2: geo_ratio_vs_default=0.9979, avg_rank=2.00, wins/losses/ties=3/1/0
+
+[inc_trees]
+  value=5.0: geo_ratio_vs_default=1.0004, avg_rank=4.50, wins/losses/ties=0/4/0
+  value=10.0: geo_ratio_vs_default=1.0009, avg_rank=4.25, wins/losses/ties=0/4/0
+  value=15.0: geo_ratio_vs_default=1.0000, avg_rank=2.00, wins/losses/ties=0/0/4
+  value=20.0: geo_ratio_vs_default=1.0002, avg_rank=2.50, wins/losses/ties=2/2/0
+  value=30.0: geo_ratio_vs_default=1.0001, avg_rank=1.75, wins/losses/ties=2/2/0
+
+[unlabeled_weight_ratio]
+  value=0.1: geo_ratio_vs_default=1.0004, avg_rank=2.75, wins/losses/ties=2/2/0
+  value=0.3: geo_ratio_vs_default=1.0013, avg_rank=3.75, wins/losses/ties=1/3/0
+  value=0.5: geo_ratio_vs_default=1.0000, avg_rank=3.00, wins/losses/ties=0/0/4
+  value=0.7: geo_ratio_vs_default=1.0002, avg_rank=2.75, wins/losses/ties=3/1/0
+  value=0.9: geo_ratio_vs_default=1.0000, avg_rank=2.75, wins/losses/ties=2/2/0
+

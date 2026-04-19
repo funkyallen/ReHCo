@@ -1,0 +1,13 @@
+﻿Method,AverageRank
+ReHCo,1.8
+FT-Transformer,2.2
+NN Self-Training,4.8
+XGBoost,5.3
+DRILL,5.5
+XGB Self-Training,6.2
+RankUp,6.5
+Co-Training,7.8
+UCVME,8.1
+NODE,8.4
+VIME,9.4
+

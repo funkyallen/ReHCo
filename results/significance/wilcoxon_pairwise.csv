@@ -1,0 +1,4 @@
+﻿Reference,Baseline,Datasets,Wins,Losses,Ties,Wilcoxon_W,Wilcoxon_p,GeoMeanRatio_ref_over_baseline,MeanRatio_ref_over_baseline,MedianDelta_ref_minus_baseline,Method
+ReHCo,FT-Transformer,10,5,5,0,25.0,0.845703125,1.001026685639275,1.0042377548543517,4.305065603904995e-05,exact
+ReHCo,XGBoost,10,10,0,0,0.0,0.001953125,0.8721642531658856,0.8754236088060139,-1.1765568259939965,exact
+
